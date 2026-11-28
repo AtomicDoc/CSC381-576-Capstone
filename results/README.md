@@ -16,7 +16,8 @@ Tables (CSV) and findings notes. Every CSV here should be saved by a script in `
 | `chinese_table.csv` | `05_language_length.py` | Person 4 | |
 | `length_table.csv` | `05_language_length.py` | Person 4 | |
 | `notes_person4.txt` | written by hand | Person 4 | |
-| `gap_table.csv` | `06_gap.py` | Desmond | |
+| `gap_table.csv` | `06_gap.py` | Desmond | done |
+| `gap_features.csv` | `06_gap.py` | Desmond | done |
 
 ## How to read `shap_values.csv`
 

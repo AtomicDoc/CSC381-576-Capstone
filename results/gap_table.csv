@@ -1,0 +1,6 @@
+model,part,change_log_odds,share_of_gap,features
+Main model (with date),What they wrote,-0.133,0.0773,"Bugs / performance, Story / characters, Fixed / redemption, Refunds / broken promises, Price / value, Gameplay, Review length"
+Main model (with date),Who was reviewing,0.0462,-0.0268,"Hours played, Got the game free, Language"
+Main model (with date),Time (date posted),-1.6332,0.9495,Date posted
+Check: refit without the date,What they wrote,-0.1768,0.1028,"Bugs / performance, Story / characters, Fixed / redemption, Refunds / broken promises, Price / value, Gameplay, Review length"
+Check: refit without the date,Who was reviewing,0.039,-0.0227,"Hours played, Got the game free, Language"
