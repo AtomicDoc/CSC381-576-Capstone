@@ -1,0 +1,5 @@
+- Chinese-language reviews account for 24.39% of the SHAP sample and are 27.33% Not Recommended, compared to 14.14% for non-Chinese reviews. This means Chinese-language reviews are 1.93 times as likely to be negative (results/chinese_table.csv).
+- Both language groups share the same 3 most important model drivers, but language ranks first for Chinese reviews while hours played ranks first for non-Chinese reviews (results/chinese_table.csv).
+- The negative review rate increases across all 4 length bands, from 9.67% for 1-5 words to 24.25% for reviews over 100 words (results/length_table.csv).
+- Non-Chinese reviews over 100 words are 2.51 times as likely to be negative as reviews containing 1-5 words (results/length_table.csv).
+- The average review length SHAP value increases from -0.328 for 1-5 words to 0.529 for reviews over 100 words, showing that review length contributes to negative predictions even when other features are included in the model (results/shap_values.csv, figures/length_shap.png).
