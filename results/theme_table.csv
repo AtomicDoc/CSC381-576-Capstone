@@ -1,0 +1,7 @@
+theme,column,reviews_mentioning,pct_of_all_reviews,pct_not_recommended_with_theme,pct_not_recommended_without_theme,difference_pct_points,mean_abs_shap
+Story & Characters,theme_story_characters,101141,13.3,14.31,17.98,-3.67,0.1426
+Bugs & Performance,theme_bugs_performance,142218,18.7,20.37,16.83,3.54,0.1329
+Refunds & Promises,theme_refunds_promises,14383,1.89,51.8,16.83,34.97,0.0637
+Price / Value,theme_price_value,27321,3.59,32.43,16.94,15.49,0.0511
+Gameplay,theme_gameplay,72040,9.47,22.43,16.98,5.45,0.0358
+Fixed / Redemption,theme_fixed_redemption,17500,2.3,17.71,17.49,0.22,0.0144
