@@ -1,0 +1,5 @@
+- The share of Not Recommended reviews falls in every hours band, from 63.0% for 0-5 hours to 7.2% for 500+ hours, and it flattens out past 200 hours (8.8% at 200-500) (results/hours_table.csv).
+- Reviewers under 10 hours are only 4.1% of all reviews (31,032 of 760,330) but wrote 12.6% of the negative ones (16,710 of 133,024); most negative reviews come from players with 10+ hours (results/hours_table.csv).
+- In the model, hours push a review toward Not Recommended below about 50 hours (average SHAP +2.42 at 0-5 hours) and toward Recommended above about 100 hours (-0.38 at 100-200, -0.90 at 500+); the effect crosses zero in the 50-100 hour band (results/shap_values.csv, figures/hours_shap.png).
+- 2024 had fewer long-time players than 2021, not more: reviewers with 200+ hours were 14.5% of 2024 reviews vs 22.8% in 2021, while the share under 10 hours barely changed (4.6% vs 4.2%) (figures/hours_2021_vs_2024.png).
+- Caution: Hours Played is each player's total in August 2024, not their hours when they reviewed, so 2024 reviewers had less time to build up hours, and we can't say playing more makes people like the game.

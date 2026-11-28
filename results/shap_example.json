@@ -1,0 +1,21 @@
+{
+ "review_id": 104810916,
+ "date": "2021-11-30",
+ "hours_played": 23.1,
+ "review_words": 264,
+ "predicted_chance_not_rec": 0.73826,
+ "base_probability": 0.1204,
+ "shap": {
+  "Hours played": 1.289,
+  "Review length (words)": 0.506,
+  "Days since launch": 0.1,
+  "Got the game free": 0.003,
+  "Language": -0.335,
+  "Mentions bugs": 0.364,
+  "Mentions story": -0.332,
+  "Mentions 'fixed'": -0.154,
+  "Mentions refunds/promises": 1.655,
+  "Mentions price": -0.004,
+  "Mentions gameplay": -0.065
+ }
+}

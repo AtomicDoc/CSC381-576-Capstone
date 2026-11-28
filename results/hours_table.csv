@@ -1,4 +1,4 @@
-hours_band,total_reviews,bad_reviews,good_reviews,percent_bad_reviews
+hours_band,total_reviews,bad_reviews,good_reviews,percent_not_recommended
 "[0.0, 5.0)",16903,10643,6260,62.9651541146542
 "[5.0, 10.0)",14129,6067,8062,42.9400523745488
 "[10.0, 25.0)",46975,15762,31213,33.55401809473124

@@ -90,8 +90,54 @@ band_stats = pd.DataFrame({
     "total_reviews": total_reviews_by_band,
     "bad_reviews": bad_reviews_by_band,
     "good_reviews": good_reviews_by_band,
-    "percent_bad_reviews": percent_by_band
+    "percent_not_recommended": percent_by_band
 })
 
 band_stats.to_csv("results/hours_table.csv")
 
+df_2021 = df[df["year"] == 2021]
+df_2024 = df[df["year"] == 2024]
+
+reviews_2021 = df_2021.groupby(
+    "hours_band", observed=False
+).size()
+
+reviews_2024 = df_2024.groupby(
+    "hours_band", observed=False
+).size()
+
+
+percent_2021 = reviews_2021 / reviews_2021.sum() * 100
+
+percent_2024 = reviews_2024 / reviews_2024.sum() * 100
+
+x = np.arange(len(labels))
+width = 0.35
+
+plt.figure(figsize=(12, 6))
+
+plt.bar(
+    x - width / 2,
+    percent_2021,
+    width,
+    label="2021"
+)
+
+plt.bar(
+    x + width / 2,
+    percent_2024,
+    width,
+    label="2024"
+)
+
+
+plt.xticks(x, labels)
+
+plt.xlabel("Hours Played")
+plt.ylabel("Percentage of Reviews (%)")
+plt.title("Distribution of Reviewer Playtime in 2021 vs. 2024")
+
+plt.legend()
+plt.tight_layout()
+plt.savefig("figures/hours_2021_vs_2024.png", dpi=300)
+plt.show()

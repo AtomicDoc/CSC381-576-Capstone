@@ -1,0 +1,15 @@
+{
+ "2021": {
+  "reviews_in_sample": 3861,
+  "actual_pct_not_recommended": 0.2357,
+  "average_predicted_chance": 0.2384,
+  "average_log_odds": -1.4185
+ },
+ "2024": {
+  "reviews_in_sample": 1795,
+  "actual_pct_not_recommended": 0.063,
+  "average_predicted_chance": 0.0658,
+  "average_log_odds": -3.1385
+ },
+ "total_gap_log_odds": -1.72
+}

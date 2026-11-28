@@ -52,6 +52,8 @@ summary = {y: {"reviews_in_sample": int((s["year"] == y).sum()),
                "average_predicted_chance": round(float(s.loc[s["year"] == y, "predicted_chance_not_rec"].mean()), 4),
                "average_log_odds": round(avg[y], 4)} for y in (Y0, Y1)}
 print(json.dumps(summary, indent=1))
+with open(os.path.join("results", "gap_summary.json"), "w") as f:
+    json.dump({str(y): v for y, v in summary.items()} | {"total_gap_log_odds": round(total, 4)}, f, indent=1)
 print(f"Total gap {Y0} -> {Y1}: {total:+.3f} log-odds")
 
 diff.rename(index=NAMES).sort_values().round(4).rename("change_log_odds").to_frame().assign(

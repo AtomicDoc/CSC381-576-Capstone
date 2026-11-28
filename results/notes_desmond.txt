@@ -1,0 +1,5 @@
+- Model check: on the 68,789 test reviews from 2024, gradient boosting scores a PR AUC of 0.249 vs 0.065 for always guessing "Recommended" (about 3.8x), but its accuracy only ties the baseline (93.5% vs 93.5%) because 93.5% of 2024 reviews are positive (results/model_scores.csv).
+- The top drivers are hours played (mean |SHAP| 0.52), language (0.52), date posted (0.49) and review length (0.31); the complaint themes are smaller: story/characters 0.14 (pushes toward Recommended) and bugs/performance 0.13 (pushes toward Not Recommended) (results/driver_ranking.csv).
+- From 2021 to 2024 the model's average predicted chance of a negative review fell from 23.8% to 6.6% (actual: 23.6% to 6.3%); the date explains 95% of that drop, what people wrote 8%, and who was reviewing -3% (results/gap_summary.json, results/gap_table.csv).
+- Fewer bug complaints explain only 4% of the drop, so our hypothesis ("the comeback was mostly fewer bug complaints") is mostly wrong (results/gap_features.csv).
+- Check: refit without the date, what people wrote still explains only 10% of the drop, so the result doesn't depend on the date feature (results/gap_table.csv).
